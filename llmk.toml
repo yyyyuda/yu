@@ -1,0 +1,4 @@
+source = [ "2025bthesis_kyousan.tex" ]
+
+latex = "platex"
+bibtex = "pbibtex"
